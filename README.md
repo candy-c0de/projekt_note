@@ -4,7 +4,7 @@ This project builds upon my `note_sql` repo, adding full multi-user authenticati
 
 ## Installation
 
-Note: All commands are intended for Linux. \n
+Note: All commands are intended for Linux.  
 Note: All four files (`main.py`, `models.py`, `database.py` and `auth.py`) need to be in the same directory.
 
 Python 3 must be installed:

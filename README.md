@@ -1,4 +1,4 @@
-# prof_note
+# projekt_note
 
 This project builds upon my `note_sql` repo, adding full multi-user authentication (JWT), secure password hashing, SQLModel integration (SQLite), and user-specific note ownership.
 

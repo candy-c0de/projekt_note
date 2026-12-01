@@ -17,7 +17,7 @@ def hashing_password(password: str):
 def verify_password(plain_password: str, hashed_password: str):
     return password_hash.verify(plain_password, hashed_password)
 
-SECRET_KEY = "jabhbvzaezufjncdhbavfd"
+SECRET_KEY = "CHANGE_ME_IN_PRODUCTION"
 ALGORITHM = "HS256"
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="login")
 
